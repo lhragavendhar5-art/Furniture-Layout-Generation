@@ -1,0 +1,27 @@
+# Auto-normalize line endings for all files
+* text=auto
+
+# Unix line endings for these files
+*.md text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.jsx text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.sh text eol=lf eol=crlf
+*.ps1 text eol=crlf
+
+# Windows line endings for these
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.exe binary
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.wt binary
+*.bson binary
